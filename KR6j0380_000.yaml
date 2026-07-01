@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6j0380/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 𭖏𡇪大道心驅策法
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1159A.xml
+    old_id: T20n1159A
+hash: sha256:86b79b86cf71e3a0130e7db39926f256b6c1967f7266899c284099c431eb30f1

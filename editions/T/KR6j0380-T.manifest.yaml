@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6j0380/T/v1
+canonical_location: https://kanripo.org/bkk/KR6j0380/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 𭖏𡇪大道心驅策法
+  identifiers:
+    krp: KR6j0380
+    cbeta: T20n1159A
+    cbeta_old_id: T20n1159A
+    authorityid: CA0002218
+    json_key: T1159A
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T20/T20n1159A.xml
+    old_id: T20n1159A
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0380_000-T.yaml, hash: 'sha256:86b79b86cf71e3a0130e7db39926f256b6c1967f7266899c284099c431eb30f1'}
+  - {seq: 1, filename: KR6j0380_001-T.yaml, hash: 'sha256:8bb210eb47272eec0da79b4e5f454fbca4b8f3fb248b2f43468db5d84e20e0c4'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6j0380_000-T.markers.yaml, hash: 'sha256:bbc2b95b74b935e0daeb0a7e713459c30b91583fd6b2cfd795487a8dffecc806'}
+  - {seq: 1, role: markers, filename: assets/KR6j0380_001-T.markers.yaml, hash: 'sha256:890e79561e161b79b69a28e83353211a635c37f03e188775d21ec6bcc980c33f'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0380_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 3365
+  label: 𭖏𡇪大道心驅策法
+  type: juan
+  level: 1
+hash: sha256:c78a85446654b7db7a03d0aa2b99c08ba0eaa303f2e2422561539b9cc45be0d4
