@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0380_000.yaml, hash: 'sha256:86b79b86cf71e3a0130e7db39926f256b6c1967f7266899c284099c431eb30f1'}
-  - {seq: 1, filename: KR6j0380_001.yaml, hash: 'sha256:1c6ed64ad4a662687cb9ddcdd7dcdc5fcc01c163facf8589d9967f83c5b61435'}
+  - {seq: 1, filename: KR6j0380_001.yaml, hash: 'sha256:8bb210eb47272eec0da79b4e5f454fbca4b8f3fb248b2f43468db5d84e20e0c4'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0380_001.markers.yaml, hash: 'sha256:06621cf146b7f3176467d5af8a3e274a179a84f80ad0555006fa556893870d5b'}
+  - {seq: 0, role: markers, filename: assets/KR6j0380_000.markers.yaml, hash: 'sha256:c8a6f6eb55694d46a48aeb522f0ab97687f4114f60ee2969bf197b65edc4231c'}
+  - {seq: 1, role: markers, filename: assets/KR6j0380_001.markers.yaml, hash: 'sha256:545ab07f19cb9a6916e1cc4f5f187e5961b415ff7733cee7e72e083c721febee'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 𭖏𡇪大道心驅策法
   type: juan
   level: 1
-hash: sha256:0bd4de0b3174bb6db751e0da771b12fc4b664e1ed0a360ee7affce70238f8d84
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:90c1d03bb871e0e65e1209b83082d1ea0cb76ddb18ab40ac8394135489a64c74
