@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6j0380/v1
 canonical_location: https://kanripo.org/bkk/KR6j0380/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 𭖏𡇪大道心驅策法
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0380_000.yaml, hash: 'sha256:86b79b86cf71e3a0130e7db39926f256b6c1967f7266899c284099c431eb30f1'}
-  - {seq: 1, filename: KR6j0380_001.yaml, hash: 'sha256:8bb210eb47272eec0da79b4e5f454fbca4b8f3fb248b2f43468db5d84e20e0c4'}
+  - {seq: 1, filename: KR6j0380_001.yaml, hash: 'sha256:0468cc1d75a44b23b3108e723659e9383141772744873aab6f6d7dcc2c3d0136'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6j0380_000.markers.yaml, hash: 'sha256:c8a6f6eb55694d46a48aeb522f0ab97687f4114f60ee2969bf197b65edc4231c'}
-  - {seq: 1, role: markers, filename: assets/KR6j0380_001.markers.yaml, hash: 'sha256:545ab07f19cb9a6916e1cc4f5f187e5961b415ff7733cee7e72e083c721febee'}
+  - {seq: 1, role: markers, filename: assets/KR6j0380_001.markers.yaml, hash: 'sha256:b24e84ee69c02923d0ea250e992b80005360aaf0db8fb4c7061ce59f3790f059'}
 table_of_contents:
 - ref:
     seq: 1
@@ -40,4 +40,7 @@ table_of_contents:
   label: 𭖏𡇪大道心驅策法
   type: juan
   level: 1
-hash: sha256:90c1d03bb871e0e65e1209b83082d1ea0cb76ddb18ab40ac8394135489a64c74
+hash: sha256:1a7c042623437390a8266419677561807b714b65a415d43409c0bfe23f6372c0
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
